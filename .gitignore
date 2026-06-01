@@ -1,0 +1,19 @@
+# Local workspace
+.Obsidian/
+.obsidian/
+.codex/
+.agents/
+.nvimlog
+
+# Common temporary files
+**/.~lock.*
+**/~$*.xlsx
+**/*.tmp
+**/*.bak
+**/*.bkp
+**/*.swp
+
+# Generated work artifacts
+**/tmp/
+**/images/
+**/capturas_intervalos/
